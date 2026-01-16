@@ -1,0 +1,48 @@
+<p-card header="Add Product">
+  <form [formGroup]="productForm" (ngSubmit)="submit()" class="p-fluid">
+
+    <div class="p-formgrid p-grid">
+
+      <div class="p-field p-col-12">
+        <label for="name">Name</label>
+        <input id="name" pInputText formControlName="name" />
+      </div>
+      <br>
+      <div class="p-field p-col-12 p-md-6">
+        <label for="price">Price</label>
+        <p-inputNumber
+          id="price"
+          formControlName="price"
+          mode="decimal"
+          [min]="0"
+        ></p-inputNumber>
+      </div>
+      <br>
+      <div class="p-field p-col-12 p-md-6">
+        <label for="quantity">Quantity</label>
+        <p-inputNumber
+          id="quantity"
+          formControlName="quantity"
+          [min]="0"
+        ></p-inputNumber>
+      </div>
+      <br>
+      <div class="p-field p-col-12">
+        <label for="category">Category</label>
+        <input id="category" pInputText formControlName="category" />
+      </div>
+
+      <br>
+      <div class="p-col-12">
+        <button
+          pButton
+          type="submit"
+          label="Add"
+          icon="pi pi-check"
+          class="p-button-success"
+        ></button>
+      </div>
+
+    </div>
+  </form>
+</p-card>

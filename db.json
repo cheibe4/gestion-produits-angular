@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": 1200,
+      "quantity": 5,
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Phone",
+      "price": 800,
+      "quantity": 10,
+      "category": "Electronics"
+    },
+    {
+      "id": "709f",
+      "name": "Apples ",
+      "price": 5000,
+      "quantity": 1000,
+      "category": "Fruits"
+    },
+    {
+      "id": "87e4",
+      "name": "t-shirt",
+      "price": 1000,
+      "quantity": 500,
+      "category": "clothes"
+    },
+    {
+      "id": "a353",
+      "name": "Samsung",
+      "price": 699,
+      "quantity": 500,
+      "category": "electronic"
+    }
+  ]
+}
